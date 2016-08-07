@@ -8,6 +8,7 @@ We can make a few cards for each word, so we get at it multiple ways. What is th
 - Personal connection
 - again, we can combine these with an example sentence.
 - Other words: can you think of any other words with similar spellings or related meanings?  
+
 ### Production: what's the word for this picture?
 - Picture: what does this word mean, what's it look like?
 - Pronunciation: can you say the word out loud? Use the IPA.
@@ -15,6 +16,7 @@ We can make a few cards for each word, so we get at it multiple ways. What is th
 - Spelling
 - Personal connection
 - Other words: can you think of any other words with similar spellings or related meanings?  
+
 ### "Spelling: How do you spell this word?
 - Gender
 - Spelling
