@@ -2,7 +2,9 @@
 - [Introduction to the IPA with English](https://fluent-forever.com/chapter3/)
 - [The 625-word base vocabulary list](https://fluent-forever.com/the-method/vocabulary/base-vocabulary-list/)
 - [Resources for the 625 words, including images for prepositions and days of the week](https://fluent-forever.com/appendix5/)
-- [Free but boring courses](https:www.fsi-language-courses.org)  
+- [Free but boring courses](https:www.fsi-language-courses.org)
+- [verbling lets you practice for 5 minutes then switch languages fast](verbling.com)
+- [livemocha is another pairing site](livemocha.com)
 
 ### General Tools especially useful for making our flashcards
 - [Hear words pronounced](https://www.Forvo.com)
