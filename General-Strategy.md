@@ -24,3 +24,5 @@ We can adapt our picture-flashcards, with example sentences that tell vivid stor
 Reading, say, Harry Potter along with the audiobook is tremendously helpful.
 
 So is writing small essays, paragraphs-long, in odd moments, and then getting them critiqued fast and free on live-8.
+
+TV series (without subtitles) are better than podcasts, radio, music, films, etc. Reading a summary of the show first can help.
