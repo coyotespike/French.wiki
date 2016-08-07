@@ -7,9 +7,9 @@
 - [livemocha is another pairing site](livemocha.com)
 
 ### Conversation Starters
-[Fluent-Forever.com/conversation-questions (a handy list of conversation topics)](Fluent-Forever.com/conversation-questions)
-[ConversationStarters.com (What is one thing you miss about being a kid?](ConversationStarters.com)
-[YouRather.com (Would you rather always be naked or always be itchy?)](YouRather.com)
+- [Fluent-Forever.com/conversation-questions (a handy list of conversation topics)](Fluent-Forever.com/conversation-questions)
+- [ConversationStarters.com (What is one thing you miss about being a kid?](ConversationStarters.com)
+- [YouRather.com (Would you rather always be naked or always be itchy?)](YouRather.com)
 ### General Tools especially useful for making our flashcards
 - [Hear words pronounced](https://www.Forvo.com)
 - [Have native speakers read sentences for you](https://www.RhinoSpike.com)
