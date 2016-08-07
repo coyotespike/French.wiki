@@ -7,3 +7,10 @@ New strategy: get remote jobs, move to London, continue working on startup ideas
 - Stage 4: After 1000-2000 words, customize with TV shows, books, conversations, etc. Read about politics, culture, technology, programming, startups, insight porn.
 
 [In this post](https://fluent-forever.com/hacking-fluent-forever/), Gabe explains why he combined Stage 2 and Stage 3 to learn Japanese. Learning vocabulary and grammar together sounds pretty doable, if one starts with simple sentences like "our cat George sits on a pillow."
+
+### More Concretely
+1. We spend a week or two on IPA English and French pronunciation.
+2. We edit the French Anki deck to add basic sentences to describe the vocabulary words.
+3. We review regularly and add 2-3 new cards per day.
+4. After 4 months or so, we find blogs, movies, TV shows, and books we're interested in.
+5. We only spend 30 minutes per day on steps 1-3.
