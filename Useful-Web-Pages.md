@@ -3,8 +3,7 @@
 - [The 625-word base vocabulary list](https://fluent-forever.com/the-method/vocabulary/base-vocabulary-list/)
 - [Resources for the 625 words, including images for prepositions and days of the week](https://fluent-forever.com/appendix5/)
 - [Free but boring courses](https:www.fsi-language-courses.org)
-- [verbling lets you practice for 5 minutes then switch languages fast](verbling.com)
-- [livemocha is another pairing site](livemocha.com)
+- [verbling lets you practice for 5 minutes then switch languages fast](https://www.verbling.com/)
 
 ### Conversation Starters
 - [Fluent-Forever.com/conversation-questions (a handy list of conversation topics)](Fluent-Forever.com/conversation-questions)
