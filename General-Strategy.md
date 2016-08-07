@@ -10,7 +10,7 @@ New strategy: get remote jobs (Tim to do webdev before data science), move to Lo
 
 ### More Concretely
 1. We spend a week or two on IPA English and French pronunciation.
-2. We edit the French Anki deck to add basic sentences to describe the vocabulary words.
+2. We edit the French Anki deck to add basic sentences to describe the vocabulary words. Get example sentences from grammar books and personalize them.
 3. We review regularly and add 2-3 new cards per day.
 4. After 4 months or so, we find blogs, movies, TV shows, and books we're interested in.
 5. We only spend 30 minutes per day on steps 1-3.
