@@ -26,3 +26,7 @@ Reading, say, Harry Potter along with the audiobook is tremendously helpful.
 So is writing small essays, paragraphs-long, in odd moments, and then getting them critiqued fast and free on live-8.
 
 TV series (without subtitles) are better than podcasts, radio, music, films, etc. Reading a summary of the show first can help.
+
+When pairing over Skype, to be efficient you can just go down your word frequency list and discuss all the words you don't know, taking notes on slang and so forth.
+
+“Seek out people who hate speaking English and hang out with them instead. Or just tell everyone you’re Albanian and you don’t speak English. No one speaks Albanian.”
