@@ -1,4 +1,4 @@
-New strategy: get remote jobs, move to London, continue working on startup ideas, become peripatetic across eastern Europe, pursue second citizenships.
+New strategy: get remote jobs (Tim to do webdev before data science), move to London, continue working on startup ideas, become peripatetic across eastern Europe, pursue second citizenships.
 
 ### Language Learning Strategy
 - Stage 1: Listen to sounds. Learn to hear them. Learn to say them.
