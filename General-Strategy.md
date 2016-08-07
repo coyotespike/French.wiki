@@ -20,3 +20,7 @@ We will have to decide when to begin other languages.
 ### Verb Declensions
 We can adapt our picture-flashcards, with example sentences that tell vivid stories on the back, to learn verbs. It is simple: perhaps Lea Seydoux performed a certain action on the back of our first flashcard. Lea catches a ball, caught a ball, had caught a ball. Now Lea teaches, taught, had taught the art of sex.
 
+### Other tips
+Reading, say, Harry Potter along with the audiobook is tremendously helpful.
+
+So is writing small essays, paragraphs-long, in odd moments, and then getting them critiqued fast and free on live-8.
