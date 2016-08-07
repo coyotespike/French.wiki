@@ -14,3 +14,5 @@ New strategy: get remote jobs, move to London, continue working on startup ideas
 3. We review regularly and add 2-3 new cards per day.
 4. After 4 months or so, we find blogs, movies, TV shows, and books we're interested in.
 5. We only spend 30 minutes per day on steps 1-3.
+
+We will have to decide when to begin other languages.
