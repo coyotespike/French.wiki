@@ -22,3 +22,4 @@
 - [Gabe's French pronunciation trainer, along with the 625-word list with stories and stuff. $20](https://fluent-forever.com/product/discount-bundle-1/)
 - [The Sounds of French, also on the IPA intro page](https://www.youtube.com/watch?v=hI2Pso1dDjM)
 - [A French Anki deck with pictures and sound, ready for us to customize and add to!](https://ankiweb.net/shared/info/449510743)
+- French IPA sounds: http://www.4stepstofluency.com/french-pronunciation/
