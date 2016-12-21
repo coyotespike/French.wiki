@@ -1,3 +1,9 @@
+### Most useful
+- Forvo
+- [Tatoeba](http://tatoeba.org/eng/) - sentence dictionary
+- Google translate
+- Google image search
+
 ### General Tools
 - [Introduction to the IPA with English](https://fluent-forever.com/chapter3/)
 - [The 625-word base vocabulary list](https://fluent-forever.com/the-method/vocabulary/base-vocabulary-list/)
@@ -5,6 +11,7 @@
 - [Free but boring courses](https:www.fsi-language-courses.org)
 - [verbling lets you practice for 5 minutes then switch languages fast](https://www.verbling.com/)
 - [LingVist](https://learn.lingvist.io)
+- [Tatoeba](http://tatoeba.org/eng/) - sentence dictionary
 
 ### Conversation Starters
 - [Fluent-Forever.com/conversation-questions (a handy list of conversation topics)](Fluent-Forever.com/conversation-questions)
